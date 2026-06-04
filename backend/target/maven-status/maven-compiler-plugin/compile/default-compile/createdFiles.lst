@@ -1,0 +1,3 @@
+com\shopwave\dto\InventoryDto.class
+com\shopwave\client\InventoryClientConfig.class
+com\shopwave\dto\InventoryDto$InventoryDtoBuilder.class

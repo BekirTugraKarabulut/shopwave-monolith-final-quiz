@@ -1,0 +1,10 @@
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\exception\InsufficientStockException.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\exception\NotFoundException.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\exception\GlobalExceptionHandler.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\repository\InventoryRepository.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\service\InventoryService.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\InventoryServiceApplication.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\controller\InventoryController.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\domain\Inventory.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\dto\InventoryDto.java
+C:\Users\bekir\Desktop\shopwave-monolith\inventory-service\src\main\java\com\shopwave\inventory\dto\QuantityRequest.java

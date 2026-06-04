@@ -1,0 +1,12 @@
+com\shopwave\inventory\repository\InventoryRepository.class
+com\shopwave\inventory\controller\InventoryController.class
+com\shopwave\inventory\dto\InventoryDto$InventoryDtoBuilder.class
+com\shopwave\inventory\exception\NotFoundException.class
+com\shopwave\inventory\dto\InventoryDto.class
+com\shopwave\inventory\dto\QuantityRequest.class
+com\shopwave\inventory\exception\InsufficientStockException.class
+com\shopwave\inventory\InventoryServiceApplication.class
+com\shopwave\inventory\domain\Inventory$InventoryBuilder.class
+com\shopwave\inventory\exception\GlobalExceptionHandler.class
+com\shopwave\inventory\domain\Inventory.class
+com\shopwave\inventory\service\InventoryService.class
